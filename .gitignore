@@ -1,0 +1,31 @@
+# Local environments and editor files
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# Downloaded sources, training products and derived statistics
+work/
+data/
+results/
+*.npz
+*.npy
+*.mat
+*.zip
+*.csv
+*.log
+*.pt
+*.pkl
+*.ckpt
+
+# Local credentials
+*.pem
+*.key
+*.p12
+*.pfx
